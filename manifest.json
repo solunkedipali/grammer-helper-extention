@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Grammar Helper",
+  "version": "1.0",
+  "description": "Check grammar in your text.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
